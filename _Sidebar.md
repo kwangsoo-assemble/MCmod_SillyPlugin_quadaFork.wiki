@@ -1,0 +1,7 @@
+- [Home](Home)
+- [Lua API](Lua-API)
+- [Commands and keys](Commands-and-keys)
+- [Cheats setting](Cheats-setting)
+- [Changes from upstream](Changes-from-upstream)
+- [Building](Building)
+- [History](History)
